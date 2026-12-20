@@ -1,0 +1,52 @@
+{
+  "empresa": "Loja Exemplo",
+  "demo": true,
+  "fornecedores": [
+    {
+      "nome": "Fornecedor 01",
+      "url": "https://fornecedor01.example"
+    },
+    {
+      "nome": "Fornecedor 02",
+      "url": "https://fornecedor02.example"
+    },
+    {
+      "nome": "Fornecedor 03",
+      "url": "https://fornecedor03.example"
+    },
+    {
+      "nome": "Fornecedor 04",
+      "url": "https://fornecedor04.example"
+    },
+    {
+      "nome": "Fornecedor 05",
+      "url": "https://fornecedor05.example"
+    }
+  ],
+  "categorias": [
+    "Papelaria",
+    "Organização"
+  ],
+  "trabalho": "dados",
+  "excel": "pedidos.xlsx",
+  "relatorios": "relatorios",
+  "fuso": "America/Sao_Paulo",
+  "agenda": {
+    "segunda": "10:00",
+    "quarta": "10:00",
+    "sexta": "10:00",
+    "sabado": "08:00"
+  },
+  "dia_relatorio": "sabado",
+  "preferencias": {
+    "pagamento": "Boleto",
+    "parcelas": 3
+  },
+  "linhas_de_marca": {
+    "LINHA DEMO": "MARCA DEMO"
+  },
+  "perfil": "Default",
+  "extensao": "",
+  "espera": 45,
+  "limite_por_site": 10
+}
